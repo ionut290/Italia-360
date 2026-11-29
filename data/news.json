@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:16:29.074421+00:00",
+  "updated_at": "2026-11-29T08:51:26.630307+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -210,6 +210,16 @@
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
+    },
+    {
+      "id": "b1601724579e68b566ec",
+      "title": "Lavori in VIA FRANCESCO RIZZOLI",
+      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
+      "date": "2026-11-22T23:00:00+00:00",
+      "description": "Ripristino basoli smossi",
+      "source": "Cantieri stradali Comune di Bologna",
+      "category": "Viabilità",
+      "quartiere": "Santo Stefano"
     },
     {
       "id": "b41139ceef4dc8c5d5df",
