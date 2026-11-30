@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:52:24.298620+00:00",
+  "updated_at": "2026-11-30T23:24:32.152910+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -142,6 +142,16 @@
       "quartiere": "Porto-Saragozza"
     },
     {
+      "id": "f877151abf459cad48da",
+      "title": "Bollettino di vigilanza 187/2026 valido dalle 00:00 del 01/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5048948/bollettino187_2026.pdf",
+      "date": "2026-11-30T11:53:42+00:00",
+      "description": "Per martedì 1 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "a9ee4b2cdd4898b9f1b5",
       "title": "Bollettino di vigilanza 186/2026 valido dalle 00:00 del 29/11/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5040913/bollettino186_2026.pdf",
@@ -196,7 +206,7 @@
       "title": "Sciopero generale nazionale di venerdì 4 dicembre: modalità per i servizi Tper",
       "url": "https://www.tper.it/sciopero4dicembre2026",
       "date": "2026-11-24T11:49:57+01:00",
-      "description": "SERVIZI DI BUS TPER DI BOLOGNA E FERRARA NON GARANTITI DALLE ORE 8.30 ALLE ORE 16.30 E DALLE ORE 19.30 A FINE SERVIZIO Per l’intera giornata di venerdì 4 dicembre le organizzazioni sindacali&nbsp; Confederazione Unitaria di Base (CUB), Sindacato Generale di Ba",
+      "description": "SERVIZI DI BUS TPER DI BOLOGNA E FERRARA NON GARANTITI DALLE ORE 8.30 ALLE ORE 16.30 E DALLE ORE 19.30 A FINE SERVIZIO &nbsp; Per l’intera giornata di venerdì 4 dicembre le organizzazioni sindacali&nbsp; Confederazione Unitaria di Base (CUB), Sindacato General",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
@@ -352,16 +362,6 @@
       "quartiere": ""
     },
     {
-      "id": "6eb17ac94e58dc7b4b1c",
-      "title": "Allerta 105/2026 valida dalle 00:00 del 10/11/2026: frane e piene dei corsi minori",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4945363/allerta105_2026.pdf",
-      "date": "2026-11-09T11:43:50+00:00",
-      "description": "Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, FC, RN. Per martedì 10 novembre sono previste precipitazioni moderate, localmente forti, lungo il crinale appenninico. Nelle zone montane saranno possibili feno",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
       "id": "3a991b14b152b8a01d51",
       "title": "Lavori in VIA LARGA",
       "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
@@ -400,16 +400,6 @@
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
-    },
-    {
-      "id": "b69484e2a7b016c311bb",
-      "title": "Lavori in VIA ALTURA",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2026-07-30T22:00:00+00:00",
-      "description": "Lavori di riqualificazione stradale.",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "Savena"
     },
     {
       "id": "b524628281cb728a6773",
