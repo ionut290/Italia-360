@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:24:32.152910+00:00",
+  "updated_at": "2026-12-01T16:07:01.905502+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -140,6 +140,16 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "09c85d70e1bd68489efd",
+      "title": "Bollettino di vigilanza 188/2026 valido dalle 00:00 del 02/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5049211/bollettino188_2026.pdf",
+      "date": "2026-12-01T11:35:33+00:00",
+      "description": "Per mercoledì 2 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
     },
     {
       "id": "f877151abf459cad48da",
@@ -352,16 +362,6 @@
       "quartiere": ""
     },
     {
-      "id": "6abc0a6ca3ed3e1cdb5b",
-      "title": "Allerta 106/2026 valida dalle 00:00 del 11/11/2026: frane e piene dei corsi minori, piene dei fiumi",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4949685/allerta106_2026.pdf",
-      "date": "2026-11-10T12:14:56+00:00",
-      "description": "Allerta +++ARANCIONE+++ per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO, BO, RA e per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, ",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
       "id": "3a991b14b152b8a01d51",
       "title": "Lavori in VIA LARGA",
       "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
@@ -536,7 +536,7 @@
       "title": "Inserimento scolastico dei profughi ucraini",
       "url": "https://www.tper.it/inserimento-scolastico-profughi-ucraini",
       "date": "2022-04-07T11:58:06+02:00",
-      "description": ".ucraina-tper { margin: 0 auto !important; text-align: left !important; } /* ========================= NAVIGAZIONE LINGUE ========================= */ .ucraina-tper .ucr-language-nav { display: flex !important; flex-wrap: wrap !important; gap: 10px !important;",
+      "description": ".ucraina-tper { margin: 0 auto !important; text-align: left !important; } .ucraina-tper .ucr-language-nav { display: flex !important; flex-wrap: wrap !important; gap: 10px !important; margin-bottom: 42px !important; } .ucraina-tper .ucr-language-link { display",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
