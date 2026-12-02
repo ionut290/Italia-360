@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:07:01.905502+00:00",
+  "updated_at": "2026-12-02T13:53:04.547499+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -142,6 +142,16 @@
       "quartiere": "Porto-Saragozza"
     },
     {
+      "id": "cbc57750ec59bfdc6a4c",
+      "title": "Bollettino di vigilanza 189/2026 valido dalle 00:00 del 03/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5057221/bollettino189_2026.pdf",
+      "date": "2026-12-02T11:37:06+00:00",
+      "description": "Per giovedì 3 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento, tuttavia sono attese, più probabilmente nelle aree pianeggianti e vallive, temperature notturne diffusamente inferiori a 0 °C con gelate.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "09c85d70e1bd68489efd",
       "title": "Bollettino di vigilanza 188/2026 valido dalle 00:00 del 02/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5049211/bollettino188_2026.pdf",
@@ -160,6 +170,26 @@
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
+    },
+    {
+      "id": "f2bd5f351734628c5aa1",
+      "title": "Lavori in VIA FILIPPO BEROALDO",
+      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
+      "date": "2026-11-29T23:00:00+00:00",
+      "description": "Rappezzi puntuali della pavimentazione stradale",
+      "source": "Cantieri stradali Comune di Bologna",
+      "category": "Viabilità",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "c18ec8f5c8899d55ff6b",
+      "title": "Lavori in VIA RIMESSE",
+      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
+      "date": "2026-11-29T23:00:00+00:00",
+      "description": "Lavori di ripristino della pavimentazione stradale. Intervento inerente la realizzazione del progetto di interramento della linea Bologna . Portomaggiore.",
+      "source": "Cantieri stradali Comune di Bologna",
+      "category": "Viabilità",
+      "quartiere": "San Donato-San Vitale"
     },
     {
       "id": "a9ee4b2cdd4898b9f1b5",
@@ -347,16 +377,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4951275/allerta108_2026.pdf",
       "date": "2026-11-12T12:11:57+00:00",
       "description": "Allerta +++ARANCIONE+++ per +++piene dei fiumi+++ nelle province di RE, MO, BO, FE, RA. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO, BO, RA, FC, RN; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, ",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "21c114e32541eea9e4b3",
-      "title": "Allerta 107/2026 valida dalle 12:00 del 11/11/2026: piene dei fiumi, frane e piene dei corsi minori, vento",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4954148/allerta107_2026.pdf",
-      "date": "2026-11-11T12:11:33+00:00",
-      "description": "Dalle 12:00 del 11 novembre 2026. Allerta +++ARANCIONE+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO e +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PC, PR, RE, M",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
