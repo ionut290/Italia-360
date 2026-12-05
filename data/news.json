@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:59:24.068967+00:00",
+  "updated_at": "2026-12-05T00:58:43.917819+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -190,16 +190,6 @@
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
-    },
-    {
-      "id": "f2bd5f351734628c5aa1",
-      "title": "Lavori in VIA FILIPPO BEROALDO",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2026-11-29T23:00:00+00:00",
-      "description": "Rappezzi puntuali della pavimentazione stradale",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "San Donato-San Vitale"
     },
     {
       "id": "a9ee4b2cdd4898b9f1b5",
