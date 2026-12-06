@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:05:59.057111+00:00",
+  "updated_at": "2026-12-06T07:34:55.758123+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -170,6 +170,16 @@
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
+    },
+    {
+      "id": "05e733bd649909db335e",
+      "title": "Lavori in VIA DELLA SELVA PESCAROLA",
+      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
+      "date": "2026-12-01T23:00:00+00:00",
+      "description": "Realizzazione di corsello pedonale a lato strada",
+      "source": "Cantieri stradali Comune di Bologna",
+      "category": "Viabilità",
+      "quartiere": "Navile"
     },
     {
       "id": "09c85d70e1bd68489efd",
