@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:13:57.633133+00:00",
+  "updated_at": "2026-12-07T21:55:59.156020+00:00",
   "items": [
     {
       "id": "f9e7513988caa7f983b2",
@@ -140,6 +140,16 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "97399f049a051e43cfe3",
+      "title": "Bollettino di vigilanza 192/2026 valido dalle 00:00 del 08/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5065892/bollettino192_2026.pdf",
+      "date": "2026-12-07T11:39:35+00:00",
+      "description": "Per le giornate di martedì 8 e mercoledì 9 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
     },
     {
       "id": "44f73796b12bbdecaa7a",
@@ -347,16 +357,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4981636/allerta111_2026.pdf",
       "date": "2026-11-15T11:44:17+00:00",
       "description": "Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di BO, FC, RN e per +++vento+++ nelle province di PR, RE, MO, BO, FC, RN. Per lunedì 16 novembre sono previste nelle prime ore della giornata piogge in prevalenza deboli, localmente m",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "9e77ecba54ec5a5f92c2",
-      "title": "Allerta 110/2026 valida dalle 00:00 del 15/11/2026: piene dei fiumi, frane e piene dei corsi minori",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4979142/allerta110_2026.pdf",
-      "date": "2026-11-14T11:44:05+00:00",
-      "description": "Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di RE, MO, BO, FE, RA e per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO, BO. Nella giornata di domenica 15 novembre, le piene generate dalle precipitazioni dei giorni precedent",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
