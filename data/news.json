@@ -1,142 +1,32 @@
 {
-  "updated_at": "2026-12-07T21:55:59.156020+00:00",
+  "updated_at": "2026-12-08T07:43:19.848315+00:00",
   "items": [
     {
-      "id": "f9e7513988caa7f983b2",
-      "title": "… e fuori nevica! Vincenzo Salemme",
-      "url": "https://culturabologna.it/events/578068",
-      "date": "2027-03-04T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "cc8ed996662fac0f8572",
-      "title": "Scannasurice",
-      "url": "https://culturabologna.it/events/574209",
-      "date": "2027-03-04T00:00:00+00:00",
-      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "5862cbd2fc9ef3268cc4",
-      "title": "Fèr Samper Cant ed gninta",
-      "url": "https://culturabologna.it/events/577849",
-      "date": "2027-03-04T00:00:00+00:00",
-      "description": "Compagnia Masetti di Luciana Minghetti",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "d44ea4cb29cc1b4cf865",
-      "title": "ADAMO ROMANO",
-      "url": "https://culturabologna.it/events/578736",
-      "date": "2027-03-02T00:00:00+00:00",
-      "description": "Teatro Dehon | Stagione 2026-2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "San Donato-San Vitale"
-    },
-    {
-      "id": "ec42fd41292cce4edd5d",
-      "title": "Ensemble Colloredo, Arsenii Moon",
-      "url": "https://culturabologna.it/events/568236",
-      "date": "2027-03-01T00:00:00+00:00",
-      "description": "Musica Insieme | I Concerti 2026|2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "178e8f51654e0bdcdb4b",
-      "title": "Arianna fra le voci. Arianna Craviotto",
-      "url": "https://culturabologna.it/events/574391",
-      "date": "2027-02-28T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "8d56e89771363a0e1f1f",
-      "title": "Il Carretto delle Storie: I Tre Porcellini",
-      "url": "https://culturabologna.it/events/576522",
-      "date": "2027-02-27T00:00:00+00:00",
-      "description": "ITC Teatro Stagione Junior 2026-2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "527550030dbc7e2865f3",
-      "title": "Ama, prega, Xanax",
-      "url": "https://culturabologna.it/events/576702",
-      "date": "2027-02-27T00:00:00+00:00",
-      "description": "con Enrica Tesio e Andrea Mirò",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "c55b0fe626b832952655",
-      "title": "Il dilemma dei cento girasoli fotovoltaici",
-      "url": "https://culturabologna.it/events/577232",
-      "date": "2027-02-27T00:00:00+00:00",
-      "description": "Matrice Teatro",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "05092f1df6f777fc2d88",
-      "title": "Melrose Avenue",
-      "url": "https://culturabologna.it/events/577630",
-      "date": "2027-02-27T00:00:00+00:00",
-      "description": "Locomotiv | Eventi stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Navile"
-    },
-    {
-      "id": "7bae5a1e1f0b7dd4744b",
-      "title": "I pianti e i lamenti dei pesci fossili",
-      "url": "https://culturabologna.it/events/574170",
-      "date": "2027-02-26T00:00:00+00:00",
+      "id": "ec45a74ce7765cdf85b7",
+      "title": "L’autunno dei succubi",
+      "url": "https://culturabologna.it/events/574267",
+      "date": "2027-04-07T00:00:00+00:00",
       "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Santo Stefano"
     },
     {
-      "id": "b32f060cde0aef1a9440",
-      "title": "Mixed by Erry. Francesco Di Leva",
-      "url": "https://culturabologna.it/events/574382",
-      "date": "2027-02-26T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "75b7b7f5da9107127fae",
-      "title": "RAFFAELLO CORTI",
-      "url": "https://culturabologna.it/events/578729",
-      "date": "2027-02-26T00:00:00+00:00",
+      "id": "494248e7f58fbc649e9f",
+      "title": "MAURA BLOOM",
+      "url": "https://culturabologna.it/events/578860",
+      "date": "2027-04-07T00:00:00+00:00",
       "description": "Teatro Dehon | Stagione 2026-2027",
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "San Donato-San Vitale"
     },
     {
-      "id": "86b2d62ab57f3be3e833",
-      "title": "Autodifesa di Caino",
-      "url": "https://culturabologna.it/events/574168",
-      "date": "2027-02-25T00:00:00+00:00",
-      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
+      "id": "cfefa53233fd78d421ca",
+      "title": "Barbaramente. Barbara D’Urso",
+      "url": "https://culturabologna.it/events/578955",
+      "date": "2027-04-07T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Porto-Saragozza"
@@ -552,11 +442,6 @@
       "quartiere": "Navile"
     }
   ],
-  "errors": [
-    {
-      "source": "Bologna Welcome",
-      "error": "Il feed non contiene articoli validi"
-    }
-  ],
-  "feeds_ok": 3
+  "errors": [],
+  "feeds_ok": 4
 }
