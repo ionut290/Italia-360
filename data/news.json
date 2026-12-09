@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T20:28:02.774579+00:00",
+  "updated_at": "2026-12-09T05:46:56.351369+00:00",
   "items": [
+    {
+      "id": "c2b304861d6c616f135d",
+      "title": "Le Baccanti",
+      "url": "https://culturabologna.it/events/574269",
+      "date": "2027-04-08T00:00:00+00:00",
+      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "3d38526ae4c27a3e57ed",
+      "title": "Viaggio al centro della Fisica. Vincenzo Schettini",
+      "url": "https://culturabologna.it/events/578959",
+      "date": "2027-04-08T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
     {
       "id": "ec45a74ce7765cdf85b7",
       "title": "L’autunno dei succubi",
@@ -20,16 +40,6 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "San Donato-San Vitale"
-    },
-    {
-      "id": "cfefa53233fd78d421ca",
-      "title": "Barbaramente. Barbara D’Urso",
-      "url": "https://culturabologna.it/events/578955",
-      "date": "2027-04-07T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
     },
     {
       "id": "97399f049a051e43cfe3",
