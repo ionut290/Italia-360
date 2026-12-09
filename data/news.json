@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:46:56.351369+00:00",
+  "updated_at": "2026-12-09T20:59:58.800431+00:00",
   "items": [
     {
       "id": "c2b304861d6c616f135d",
@@ -40,6 +40,16 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "e1fc8847de80accccae0",
+      "title": "Bollettino di vigilanza 193/2026 valido dalle 00:00 del 10/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5086263/bollettino193_2026.pdf",
+      "date": "2026-12-09T11:38:52+00:00",
+      "description": "Nella giornata di giovedì 10 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia, sulle aree del crinale appenninico e quelle limitrofe non si esclude localmente e temporaneamente un'intensificazione della ventilazione dai qua",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
     },
     {
       "id": "97399f049a051e43cfe3",
@@ -252,16 +262,6 @@
       "quartiere": ""
     },
     {
-      "id": "4f83924fcb3a1181276b",
-      "title": "Allerta 111/2026 valida dalle 00:00 del 16/11/2026: frane e piene dei corsi minori, vento",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4981636/allerta111_2026.pdf",
-      "date": "2026-11-15T11:44:17+00:00",
-      "description": "Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di BO, FC, RN e per +++vento+++ nelle province di PR, RE, MO, BO, FC, RN. Per lunedì 16 novembre sono previste nelle prime ore della giornata piogge in prevalenza deboli, localmente m",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
       "id": "3a991b14b152b8a01d51",
       "title": "Lavori in VIA LARGA",
       "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
@@ -277,16 +277,6 @@
       "url": "https://www.tper.it/news/carta-del-docente-online",
       "date": "2026-09-17T09:35:46+02:00",
       "description": "Da oggi è possibile utilizzare la Carta del docente per acquistare titoli di viaggio Tper nei bacini di Bologna e Ferrara . Tper ha completato sia la registrazione presso il portale nazionale del Ministero sia le procedure informatiche necessarie per abilitare",
-      "source": "TPER Bologna",
-      "category": "Trasporti",
-      "quartiere": ""
-    },
-    {
-      "id": "cedd6e85c52d86f16481",
-      "title": "Dal 15 settembre è attiva la linea 449 (S. Giorgio di Piano SFM - Z.I. Bentivoglio - Ca' de Fabbri - Z.I. Minerbio)",
-      "url": "https://www.tper.it/nuova-linea-449-dal-15-09-2026",
-      "date": "2026-09-08T17:16:27+02:00",
-      "description": "Martedì 15 settembre entra in funzione la nuova linea 449 che, dal lunedì al venerdì, collega la stazione di San Giorgio di Piano con l’Ospedale e la zona industriale di Bentivoglio, Cà de Fabbri e la zona industriale Ronchi di Minerbio, assorbendo&nbsp;la lin",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
