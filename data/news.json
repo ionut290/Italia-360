@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-09T20:59:58.800431+00:00",
+  "updated_at": "2026-12-10T09:39:05.377326+00:00",
   "items": [
+    {
+      "id": "a31cf61e93452dd657c5",
+      "title": "Shakespeare and me. Andrea Pennacchi",
+      "url": "https://culturabologna.it/events/578961",
+      "date": "2027-04-09T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "59ddbdd54a4567ebdf8d",
+      "title": "ERaULISSE L’ultimo viaggio",
+      "url": "https://culturabologna.it/events/579383",
+      "date": "2027-04-09T00:00:00+00:00",
+      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "4d73279e831f6184c770",
+      "title": "The Tubs",
+      "url": "https://culturabologna.it/events/578165",
+      "date": "2027-04-09T00:00:00+00:00",
+      "description": "Covo Club | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "2e0584f10ca1cd2e3fed",
+      "title": "C'ERAVAMO TANTO ODIATI",
+      "url": "https://culturabologna.it/events/578862",
+      "date": "2027-04-09T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "474ec4a339fdf2dd3787",
+      "title": "MALINCONICO – Moderatamente Felice",
+      "url": "https://culturabologna.it/events/581025",
+      "date": "2027-04-09T00:00:00+00:00",
+      "description": "Rassegna 'Prosa”",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
     {
       "id": "c2b304861d6c616f135d",
       "title": "Le Baccanti",
