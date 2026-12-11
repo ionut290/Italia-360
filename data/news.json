@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-10T09:39:05.377326+00:00",
+  "updated_at": "2026-12-11T03:29:16.537550+00:00",
   "items": [
+    {
+      "id": "475e742bcccd61529855",
+      "title": "La scatola",
+      "url": "https://culturabologna.it/events/579390",
+      "date": "2027-04-10T00:00:00+00:00",
+      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "e934cafbf5d950b513aa",
+      "title": "La futura classe dirigente",
+      "url": "https://culturabologna.it/events/576164",
+      "date": "2027-04-10T00:00:00+00:00",
+      "description": "drammaturgia e regia di Caterina Marino | ITC Teatro 2026/2027 - Contemporaneo",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "904d0ffbcf4799a1d97b",
+      "title": "Io che odio solo te",
+      "url": "https://culturabologna.it/events/581028",
+      "date": "2027-04-10T00:00:00+00:00",
+      "description": "Rassegna 'Le Torri OFF”",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "e6a4b4562205fed356cb",
+      "title": "Nel mezzo del cammin… ci scappa da ridere",
+      "url": "https://culturabologna.it/events/576709",
+      "date": "2027-04-10T00:00:00+00:00",
+      "description": "con Davide Dalfiume e gli allievi del corso di comicità di Università Aperta di Imola",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
     {
       "id": "a31cf61e93452dd657c5",
       "title": "Shakespeare and me. Andrea Pennacchi",
@@ -90,6 +130,16 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "c6d7b825f6fa1916d35f",
+      "title": "Bollettino di vigilanza 194/2026 valido dalle 00:00 del 11/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5087313/bollettino194_2026.pdf",
+      "date": "2026-12-10T11:40:17+00:00",
+      "description": "Per la giornata di venerdì 11 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia sulle aree di crinale appenninico, durante le ore notturne, si prevedono venti forti (50-61 Km/h) da sud ovest, con possibili temporanei rinforz",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
     },
     {
       "id": "e1fc8847de80accccae0",
@@ -297,16 +347,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4994164/allerta113_2026.pdf",
       "date": "2026-11-17T12:03:04+00:00",
       "description": "Allerta +++ARANCIONE+++ per +++vento+++ nelle province di FC, RN. Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO, BO, FC, RN; per +++vento+++ nelle province di PR, RE, MO, BO, RA, FC, RN. Per la giornata di mercoledì",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "65627a577285f7a3c0a9",
-      "title": "Allerta 112/2026 valida dalle 00:00 del 17/11/2026: frane e piene dei corsi minori, vento",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4989884/allerta112_2026.pdf",
-      "date": "2026-11-16T11:55:11+00:00",
-      "description": "Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO, BO, FC, RN e per +++vento+++ nelle province di PC, PR, RE, MO, BO, RA, FC, RN. Per la giornata di martedì 17 novembre le precipitazioni previste potranno generare nelle",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
