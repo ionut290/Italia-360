@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T20:54:30.468421+00:00",
+  "updated_at": "2026-12-12T11:07:47.602455+00:00",
   "items": [
+    {
+      "id": "341e17a4a53d0a850d81",
+      "title": "Il Gruffalò",
+      "url": "https://culturabologna.it/events/578964",
+      "date": "2027-04-11T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "ce37ec1164d00b4d519d",
+      "title": "La serva padrona di Pergolesi",
+      "url": "https://culturabologna.it/events/573132",
+      "date": "2027-04-11T00:00:00+00:00",
+      "description": "Stagione per famiglie e scuole 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "05edba7a5b5278ec9cfa",
+      "title": "ANCHE TU? Scene di un’amicizia",
+      "url": "https://culturabologna.it/events/579393",
+      "date": "2027-04-11T00:00:00+00:00",
+      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
     {
       "id": "475e742bcccd61529855",
       "title": "La scatola",
@@ -290,16 +320,6 @@
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
-    },
-    {
-      "id": "b1601724579e68b566ec",
-      "title": "Lavori in VIA FRANCESCO RIZZOLI",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2026-11-22T23:00:00+00:00",
-      "description": "Ripristino basoli smossi",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "Santo Stefano"
     },
     {
       "id": "b41139ceef4dc8c5d5df",
