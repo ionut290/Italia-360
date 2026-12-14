@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-13T17:44:29.212254+00:00",
+  "updated_at": "2026-12-14T07:55:21.784659+00:00",
   "items": [
+    {
+      "id": "e7ece5c87a506fa06fc2",
+      "title": "Così è se vi pare",
+      "url": "https://culturabologna.it/events/574271",
+      "date": "2027-04-13T00:00:00+00:00",
+      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "9d2d73be5935d67ee8ce",
+      "title": "Alieni in laguna",
+      "url": "https://culturabologna.it/events/578754",
+      "date": "2027-04-13T00:00:00+00:00",
+      "description": "con Andrea Pennacchi",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "854021b9fee1dcf65e2b",
+      "title": "XHULIANO DULE",
+      "url": "https://culturabologna.it/events/578865",
+      "date": "2027-04-13T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "1b2343f615b5a7957e96",
+      "title": "Non ha senso ma mi adeguo. Monologo di pragmatismo comico",
+      "url": "https://culturabologna.it/events/555299",
+      "date": "2027-04-13T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2025/2026",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "7dafabd08706978a71ce",
+      "title": "Vaz Tè",
+      "url": "https://culturabologna.it/events/582939",
+      "date": "2027-04-13T00:00:00+00:00",
+      "description": "Locomotiv | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
     {
       "id": "98765e95ab9618c392aa",
       "title": "Katia e Marielle Labèque",
