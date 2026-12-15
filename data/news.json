@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T07:55:21.784659+00:00",
+  "updated_at": "2026-12-15T05:09:27.158318+00:00",
   "items": [
+    {
+      "id": "e246eeb56b97df26e410",
+      "title": "Io e Gianlu. Marta Zoboli e Gianluca De Angelis",
+      "url": "https://culturabologna.it/events/578996",
+      "date": "2027-04-14T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "d34fa89a9bf7d11d9257",
+      "title": "Yuki Serino e Martin Nöbauer",
+      "url": "https://culturabologna.it/events/577101",
+      "date": "2027-04-14T00:00:00+00:00",
+      "description": "ERF#StignaniMusica | Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
     {
       "id": "e7ece5c87a506fa06fc2",
       "title": "Così è se vi pare",
@@ -222,6 +242,16 @@
       "quartiere": "San Donato-San Vitale"
     },
     {
+      "id": "27fd60fa69134a357e94",
+      "title": "Bollettino di vigilanza 196/2026 valido dalle 00:00 del 15/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5107510/bollettino196_2026.pdf",
+      "date": "2026-12-14T11:35:13+00:00",
+      "description": "Per martedì 15 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "2fbed65a4deab821a443",
       "title": "Bollettino di vigilanza 195/2026 valido dalle 00:00 del 12/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5094923/bollettino195_2026.pdf",
@@ -269,6 +299,16 @@
       "description": "Da sabato 5 a lunedì 7 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia sono previste, nelle aree di pianura, temperature di notte ed al mattino diffusamente inferiori a 0°C con possibilità di gelate estese.",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
+      "id": "dba576e31cd17043bb7a",
+      "title": "Boost e MiMuovo: ricarichi e viaggi subito",
+      "url": "https://www.tper.it/news/boost-mimuovo-ricarica-immediata",
+      "date": "2026-12-04T10:36:41+01:00",
+      "description": ".codice-tper.news-ricarica { text-align: left !important; margin: 0 auto !important; } .codice-tper.news-ricarica h2 { margin: 32px 0 16px !important; } .codice-tper.news-ricarica p { margin: 0 0 16px !important; } .codice-tper.news-ricarica ul, .codice-tper.n",
+      "source": "TPER Bologna",
+      "category": "Trasporti",
       "quartiere": ""
     },
     {
@@ -417,16 +457,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4995528/allerta115_2026.pdf",
       "date": "2026-11-19T11:58:10+00:00",
       "description": "Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO, BO. Per venerdì 20 novembre, a seguito delle precipitazioni dei giorni precedenti, saranno possibili localizzati fenomeni franosi su versanti caratterizzati da condizio",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "53e26dbd707f5a06c197",
-      "title": "Allerta 114/2026 valida dalle 00:00 del 19/11/2026: vento, piene dei fiumi, frane e piene dei corsi minori, temporali",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4998773/allerta114_2026.pdf",
-      "date": "2026-11-18T12:02:29+00:00",
-      "description": "Allerta +++ARANCIONE+++ per +++vento+++ nelle province di PC, PR, RE, MO, BO, RA, FC, RN. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PC, PR, RE, MO, BO, FE, RA, FC, RN; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
