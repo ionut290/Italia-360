@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:12:39.252918+00:00",
+  "updated_at": "2026-12-16T12:26:06.736150+00:00",
   "items": [
     {
       "id": "778277a0c8bd4e9e20be",
@@ -232,34 +232,14 @@
       "quartiere": "Porto-Saragozza"
     },
     {
-      "id": "3d38526ae4c27a3e57ed",
-      "title": "Viaggio al centro della Fisica. Vincenzo Schettini",
-      "url": "https://culturabologna.it/events/578959",
-      "date": "2027-04-08T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "ec45a74ce7765cdf85b7",
-      "title": "L’autunno dei succubi",
-      "url": "https://culturabologna.it/events/574267",
-      "date": "2027-04-07T00:00:00+00:00",
-      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Santo Stefano"
-    },
-    {
-      "id": "494248e7f58fbc649e9f",
-      "title": "MAURA BLOOM",
-      "url": "https://culturabologna.it/events/578860",
-      "date": "2027-04-07T00:00:00+00:00",
-      "description": "Teatro Dehon | Stagione 2026-2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "San Donato-San Vitale"
+      "id": "1d81d1a240c2e8cb0947",
+      "title": "Bollettino di vigilanza 198/2026 valido dalle 00:00 del 17/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5116165/bollettino198_2026.pdf",
+      "date": "2026-12-16T11:41:29+00:00",
+      "description": "Per giovedì 17 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento, tuttavia dalla seconda parte della giornata sono previste precipitazioni da sparse a diffuse, soprattutto sui settori appenninici. Sono previsti inoltre venti forti (50",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
     },
     {
       "id": "06914efef265470b87c6",
@@ -467,16 +447,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5011413/allerta116_2026.pdf",
       "date": "2026-11-21T11:55:33+00:00",
       "description": "Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PC, PR, RE, MO, BO, FE, RA; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, RA; per +++vento+++ nelle province di PC, PR, RE, MO, BO, RA, FC, RN. Nella giornata di ",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "daebf56e794847400957",
-      "title": "Bollettino di vigilanza 182/2026 valido dalle 00:00 del 21/11/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5007076/bollettino182_2026.pdf",
-      "date": "2026-11-20T11:41:52+00:00",
-      "description": "Per sabato 21 novembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
