@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T05:09:27.158318+00:00",
+  "updated_at": "2026-12-16T01:12:39.252918+00:00",
   "items": [
+    {
+      "id": "778277a0c8bd4e9e20be",
+      "title": "IN A LIFETIME",
+      "url": "https://culturabologna.it/events/581282",
+      "date": "2027-04-15T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "b3a7e04073fd48eb36ec",
+      "title": "POVERINI!",
+      "url": "https://culturabologna.it/events/580421",
+      "date": "2027-04-15T00:00:00+00:00",
+      "description": "La classe dirigente del 2050",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
     {
       "id": "e246eeb56b97df26e410",
       "title": "Io e Gianlu. Marta Zoboli e Gianluca De Angelis",
@@ -242,6 +262,16 @@
       "quartiere": "San Donato-San Vitale"
     },
     {
+      "id": "06914efef265470b87c6",
+      "title": "Bollettino di vigilanza 197/2026 valido dalle 00:00 del 16/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5111876/bollettino197_2026.pdf",
+      "date": "2026-12-15T11:51:01+00:00",
+      "description": "Per mercoledì 16 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "27fd60fa69134a357e94",
       "title": "Bollettino di vigilanza 196/2026 valido dalle 00:00 del 15/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5107510/bollettino196_2026.pdf",
@@ -452,16 +482,6 @@
       "quartiere": ""
     },
     {
-      "id": "154d6a3ce238f938ee54",
-      "title": "Allerta 115/2026 valida dalle 00:00 del 20/11/2026: frane e piene dei corsi minori",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/4995528/allerta115_2026.pdf",
-      "date": "2026-11-19T11:58:10+00:00",
-      "description": "Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO, BO. Per venerdì 20 novembre, a seguito delle precipitazioni dei giorni precedenti, saranno possibili localizzati fenomeni franosi su versanti caratterizzati da condizio",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
       "id": "3a991b14b152b8a01d51",
       "title": "Lavori in VIA LARGA",
       "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
@@ -490,16 +510,6 @@
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
-    },
-    {
-      "id": "b524628281cb728a6773",
-      "title": "Lavori in VIA SANTA",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2026-03-22T23:00:00+00:00",
-      "description": "Lavori di rifacimento facciata e coperto del fabbricato.",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "Santo Stefano"
     },
     {
       "id": "a32578df2c0a5571be18",
