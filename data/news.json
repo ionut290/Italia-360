@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:25:59.589069+00:00",
+  "updated_at": "2026-12-17T09:52:06.304913+00:00",
   "items": [
     {
       "id": "5a5293b218113aa785c7",
@@ -537,6 +537,16 @@
       "url": "https://www.tper.it/pagamenti-contactless-preautorizzazione-1-marzo-2026",
       "date": "2026-03-03T14:05:43+01:00",
       "description": "Se paghi il viaggio con carta contactless direttamente a bordo autobus, dal 1° marzo 2026 cambia il sistema di pre-autorizzazione. L’importo pre-autorizzato potrà variare da 0 euro fino a 2,30 euro , in base al circuito della carta utilizzata. Per alcuni circu",
+      "source": "TPER Bologna",
+      "category": "Trasporti",
+      "quartiere": ""
+    },
+    {
+      "id": "92d477bcb135eccb0d04",
+      "title": "Chiusura punto Tper – Silla",
+      "url": "https://www.tper.it/news/chiusura-punto-tper-silla",
+      "date": "2026-02-16T08:54:28+01:00",
+      "description": "Si informa che il Punto Tper di Silla , nel Comune di Castel di Casio, resterà chiuso al pubblico il 18 dicembre 2026 . Il servizio riprenderà regolarmente dal primo giorno utile successivo , secondo i consueti orari di apertura.",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
