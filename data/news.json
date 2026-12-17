@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-16T21:44:46.731794+00:00",
+  "updated_at": "2026-12-17T02:25:59.589069+00:00",
   "items": [
+    {
+      "id": "5a5293b218113aa785c7",
+      "title": "LA STRANISSIMA COPPIA",
+      "url": "https://culturabologna.it/events/578870",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "064598bf3d151797643e",
+      "title": "Poveri cristi",
+      "url": "https://culturabologna.it/events/574273",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "adf2c3a4fb89aee75a54",
+      "title": "La futura classe dirigente",
+      "url": "https://culturabologna.it/events/577286",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Caterina Marino",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "3b0c544fc5b736ca8a1f",
+      "title": "Ma a noi piace pensarlo ancora dietro al motore… I Musici di Guccini",
+      "url": "https://culturabologna.it/events/578999",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "de4becb0a23d921e7ee9",
+      "title": "Bad Nerves",
+      "url": "https://culturabologna.it/events/582035",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Locomotiv | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "195b3339443734a376e1",
+      "title": "Boreyko, Ho | Silvestrov – Mozart - Stravinskij",
+      "url": "https://culturabologna.it/events/583492",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Stagione Sinfonica 2027 del Teatro Comunale di Bologna",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
     {
       "id": "778277a0c8bd4e9e20be",
       "title": "IN A LIFETIME",
@@ -220,16 +280,6 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": ""
-    },
-    {
-      "id": "c2b304861d6c616f135d",
-      "title": "Le Baccanti",
-      "url": "https://culturabologna.it/events/574269",
-      "date": "2027-04-08T00:00:00+00:00",
-      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
     },
     {
       "id": "1d81d1a240c2e8cb0947",
