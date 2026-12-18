@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-17T21:14:38.448512+00:00",
+  "updated_at": "2026-12-18T00:41:00.112830+00:00",
   "items": [
+    {
+      "id": "0be545c1d6ffa5c41bb0",
+      "title": "Eleazaro Rossi | Kamikaze",
+      "url": "https://culturabologna.it/events/567719",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "Teatro Duse stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Santo Stefano"
+    },
+    {
+      "id": "188944a268a1722a70b6",
+      "title": "Sfidati di me. Paolo Kessisoglu",
+      "url": "https://culturabologna.it/events/579005",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "63faa47ff1592f6d65d6",
+      "title": "Stardust - polvere di stelle",
+      "url": "https://culturabologna.it/events/579919",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "Regia e intepretazione di Alessia Canducci - Musiche eseguite dal vivo Federico Squassabia - Editing video Giovanni Vincenti Tratto dall’omonimo libro di Hannah Arnesen Uno spettacolo per aprire gli occhi sul cambiamento climatico - capire le ragioni di The La",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "57c3feb1406d00d854e3",
+      "title": "Spettacolo di beneficenza",
+      "url": "https://culturabologna.it/events/580556",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "Stagione 2026-2027 Compagnia I Teatralmente Instabili di Baricella",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "750ee2117ae60f8e9f56",
+      "title": "Buster Keaton: Cineconcerto",
+      "url": "https://culturabologna.it/events/573106",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "Caro teatro, ti scrivo....| Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "0eba5d9c28d17da30f86",
+      "title": "A un metro da te",
+      "url": "https://culturabologna.it/events/579398",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "b274eb2fa3cc352dc023",
+      "title": "THE COMEDY ANGELS",
+      "url": "https://culturabologna.it/events/580524",
+      "date": "2027-04-17T00:00:00+00:00",
+      "description": "umorismo",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
     {
       "id": "5a5293b218113aa785c7",
       "title": "LA STRANISSIMA COPPIA",
