@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:55:58.703796+00:00",
+  "updated_at": "2026-12-19T14:11:48.737037+00:00",
   "items": [
     {
       "id": "48458a69f751e63774a9",
@@ -322,6 +322,16 @@
       "quartiere": ""
     },
     {
+      "id": "28b3d97e0b988ddb2f9d",
+      "title": "Allerta 122/2026 valida dalle 00:00 del 20/12/2026: piene dei fiumi, frane e piene dei corsi minori, vento e altri fenomeni.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5129312/allerta122_2026.pdf",
+      "date": "2026-12-19T11:59:43+00:00",
+      "description": "Allerta +++ARANCIONE+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO, BO, RA. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PC, PR, RE, MO, BO, FE, RA; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, ",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "c02b54d94c9107b6df52",
       "title": "Allerta 121/2026 valida dalle 00:00 del 19/12/2026: piene dei fiumi, frane e piene dei corsi minori, vento e altri fenomeni.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5123105/allerta121_2026.pdf",
@@ -517,16 +527,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5023908/allerta118_2026.pdf",
       "date": "2026-11-24T11:55:21+00:00",
       "description": "Allerta +++ARANCIONE+++ per +++frane e piene dei corsi minori+++ nelle province di PR, RE, MO; Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO, BO, RA; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, R",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "a0d893d9f275e93efc2b",
-      "title": "Bollettino di vigilanza 183/2026 valido dalle 00:00 del 24/11/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5019642/bollettino183_2026.pdf",
-      "date": "2026-11-23T11:48:24+00:00",
-      "description": "Nella giornata di martedì 24 novembre non sono previsti fenomeni significativi ai fini dell'allertamento, tuttavia, nelle aree interessate dalle precipitazioni dei giorni precedenti, non si escludono occasionali fenomeni franosi sui versanti caratterizzati da ",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
