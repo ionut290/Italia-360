@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T22:48:18.868666+00:00",
+  "updated_at": "2026-12-19T02:11:52.645674+00:00",
   "items": [
+    {
+      "id": "48458a69f751e63774a9",
+      "title": "’80 contro ’90. Gino Castaldo e Ema Stokholma",
+      "url": "https://culturabologna.it/events/579007",
+      "date": "2027-04-18T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "cc681e97bee56ed325ab",
+      "title": "Rosaluna e i lupi",
+      "url": "https://culturabologna.it/events/579448",
+      "date": "2027-04-18T00:00:00+00:00",
+      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
     {
       "id": "0be545c1d6ffa5c41bb0",
       "title": "Eleazaro Rossi | Kamikaze",
