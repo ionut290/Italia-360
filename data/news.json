@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:59:10.299914+00:00",
+  "updated_at": "2026-12-20T06:20:39.871121+00:00",
   "items": [
     {
       "id": "4c36c5cc2a8e9a705bb5",
@@ -40,6 +40,16 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Navile"
+    },
+    {
+      "id": "ecbd876992ef808549b6",
+      "title": "Azzena, Mariotti",
+      "url": "https://culturabologna.it/events/583637",
+      "date": "2027-04-18T00:00:00+00:00",
+      "description": "Haydn, Mozart | Gioia. Matinée domenicali 2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
     },
     {
       "id": "0be545c1d6ffa5c41bb0",
@@ -292,56 +302,6 @@
       "quartiere": ""
     },
     {
-      "id": "05edba7a5b5278ec9cfa",
-      "title": "ANCHE TU? Scene di un’amicizia",
-      "url": "https://culturabologna.it/events/579393",
-      "date": "2027-04-11T00:00:00+00:00",
-      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Navile"
-    },
-    {
-      "id": "475e742bcccd61529855",
-      "title": "La scatola",
-      "url": "https://culturabologna.it/events/579390",
-      "date": "2027-04-10T00:00:00+00:00",
-      "description": "Teatro Testoni Ragazzi. Dove lo sguardo si allarga | Stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Navile"
-    },
-    {
-      "id": "e934cafbf5d950b513aa",
-      "title": "La futura classe dirigente",
-      "url": "https://culturabologna.it/events/576164",
-      "date": "2027-04-10T00:00:00+00:00",
-      "description": "drammaturgia e regia di Caterina Marino | ITC Teatro 2026/2027 - Contemporaneo",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "904d0ffbcf4799a1d97b",
-      "title": "Io che odio solo te",
-      "url": "https://culturabologna.it/events/581028",
-      "date": "2027-04-10T00:00:00+00:00",
-      "description": "Rassegna 'Le Torri OFF”",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "e6a4b4562205fed356cb",
-      "title": "Nel mezzo del cammin… ci scappa da ridere",
-      "url": "https://culturabologna.it/events/576709",
-      "date": "2027-04-10T00:00:00+00:00",
-      "description": "con Davide Dalfiume e gli allievi del corso di comicità di Università Aperta di Imola",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
       "id": "28b3d97e0b988ddb2f9d",
       "title": "Allerta 122/2026 valida dalle 00:00 del 20/12/2026: piene dei fiumi, frane e piene dei corsi minori, vento e altri fenomeni.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5129312/allerta122_2026.pdf",
@@ -587,16 +547,6 @@
       "url": "https://www.tper.it/pagamenti-contactless-preautorizzazione-1-marzo-2026",
       "date": "2026-03-03T14:05:43+01:00",
       "description": "Se paghi il viaggio con carta contactless direttamente a bordo autobus, dal 1° marzo 2026 cambia il sistema di pre-autorizzazione. L’importo pre-autorizzato potrà variare da 0 euro fino a 2,30 euro , in base al circuito della carta utilizzata. Per alcuni circu",
-      "source": "TPER Bologna",
-      "category": "Trasporti",
-      "quartiere": ""
-    },
-    {
-      "id": "92d477bcb135eccb0d04",
-      "title": "Chiusura punto Tper – Silla",
-      "url": "https://www.tper.it/news/chiusura-punto-tper-silla",
-      "date": "2026-02-16T08:54:28+01:00",
-      "description": "Si informa che il Punto Tper di Silla , nel Comune di Castel di Casio, resterà chiuso al pubblico il 18 dicembre 2026 . Il servizio riprenderà regolarmente dal primo giorno utile successivo , secondo i consueti orari di apertura.",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
