@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T22:10:00.395483+00:00",
+  "updated_at": "2026-12-20T00:59:10.299914+00:00",
   "items": [
+    {
+      "id": "4c36c5cc2a8e9a705bb5",
+      "title": "Ettore Pagano, Naoko Sonoda",
+      "url": "https://culturabologna.it/events/568245",
+      "date": "2027-04-19T00:00:00+00:00",
+      "description": "Musica Insieme | I Concerti 2026|2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "6b150d920efd7c97f63b",
+      "title": "Francesco Renga | Live Teatri 2027",
+      "url": "https://culturabologna.it/events/573281",
+      "date": "2027-04-19T00:00:00+00:00",
+      "description": "Teatro EuropAuditorium stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
     {
       "id": "48458a69f751e63774a9",
       "title": "’80 contro ’90. Gino Castaldo e Ema Stokholma",
@@ -600,16 +620,6 @@
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
-    },
-    {
-      "id": "a78c158832ffc8d5bf33",
-      "title": "Lavori in VIA SABOTINO",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2025-11-23T23:00:00+00:00",
-      "description": "Lavori di ripristino del muro esterno della Caserma \"Mameli\"",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "Porto-Saragozza"
     },
     {
       "id": "da6769cdc904d1ecf5da",
