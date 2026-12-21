@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-20T22:24:33.664611+00:00",
+  "updated_at": "2026-12-21T02:06:08.091466+00:00",
   "items": [
+    {
+      "id": "73af437f9b70688206ec",
+      "title": "Gans",
+      "url": "https://culturabologna.it/events/580068",
+      "date": "2027-04-20T00:00:00+00:00",
+      "description": "Locomotiv | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "f1efca3aabf62332b9ad",
+      "title": "75 anni di jazz. Doctor Dixie Jazz Band",
+      "url": "https://culturabologna.it/events/582589",
+      "date": "2027-04-20T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
     {
       "id": "4c36c5cc2a8e9a705bb5",
       "title": "Ettore Pagano, Naoko Sonoda",
