@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:55:47.957734+00:00",
+  "updated_at": "2026-12-21T18:58:13.000177+00:00",
   "items": [
     {
       "id": "73af437f9b70688206ec",
@@ -322,6 +322,16 @@
       "quartiere": ""
     },
     {
+      "id": "35b48ff97589b2043496",
+      "title": "Allerta 124/2026 valida dalle 12:00 del 21-12-2026: piene dei fiumi, frane e piene dei corsi minori, mareggiate",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5148732/allerta124_2026.pdf",
+      "date": "2026-12-21T12:09:25+00:00",
+      "description": "Dalle 12:00 del 21 dicembre 2026. Allerta +++ARANCIONE+++ per +++piene dei fiumi+++ nelle province di RE, MO, BO, FE, RA. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di B0, RA; per +++frane e piene dei corsi minori+++ nelle province di PC, PR",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "f8ea4f0352d7327be248",
       "title": "Allerta 123/2026 valida dalle 12:00 del 20/12/2026: piene dei fiumi, frane e piene dei corsi minori, vento",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5137235/allerta123_2026.pdf",
@@ -517,16 +527,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5024275/bollettino184_2026.pdf",
       "date": "2026-11-26T11:45:52+00:00",
       "description": "Per la giornata di venerdì 27 novembre non si prevedono fenomeni significativi ai fini dell'allertamento. Tuttavia non si escludono occasionali fenomeni franosi sui versanti caratterizzati da condizioni idrogeologiche particolarmente fragili, a seguito delle p",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "66528bf51c3418222ecc",
-      "title": "Allerta 119/2026 valida dalle 00:00 del 26/11/2026: piene dei fiumi, frane e piene dei corsi minori, vento e altri fenomeni.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5028153/allerta119_2026.pdf",
-      "date": "2026-11-25T11:46:23+00:00",
-      "description": "Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO, BO, FE, RA; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO, RA, FC, RN; per +++vento+++ nelle province di PR, RE, MO, BO, RA, FC, RN; per +++mareggiate+",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
