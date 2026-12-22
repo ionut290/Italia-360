@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:55:16.953273+00:00",
+  "updated_at": "2026-12-22T16:47:28.595933+00:00",
   "items": [
     {
       "id": "8c8ff6c87f9d78fa4c58",
@@ -352,6 +352,16 @@
       "quartiere": ""
     },
     {
+      "id": "39d624066673fad1be9c",
+      "title": "Allerta 125/2026 valida dalle 00:00 del 23/12/2026: piene dei fiumi",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5155146/allerta125_2026.pdf",
+      "date": "2026-12-22T11:44:06+00:00",
+      "description": "Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di B0, FE e RA. Per mercoledì 23 dicembre non sono previste ulteriori precipitazioni. La criticità gialla nella macroarea D1 è riferita alla propagazione della piena dei giorni scorsi nel tratto val",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "35b48ff97589b2043496",
       "title": "Allerta 124/2026 valida dalle 12:00 del 21-12-2026: piene dei fiumi, frane e piene dei corsi minori, mareggiate",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5148732/allerta124_2026.pdf",
@@ -547,16 +557,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5032714/bollettino185_2026.pdf",
       "date": "2026-11-27T11:41:41+00:00",
       "description": "Per sabato 28 novembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia, a causa del rinforzo della ventilazione in mare aperto, non si esclude al mattino un temporaneo aumento del moto ondoso fino a molto mosso al largo, in partico",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "b99d46ff69696b28b399",
-      "title": "Bollettino di vigilanza 184/2026 valido dalle 00:00 del 27/11/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5024275/bollettino184_2026.pdf",
-      "date": "2026-11-26T11:45:52+00:00",
-      "description": "Per la giornata di venerdì 27 novembre non si prevedono fenomeni significativi ai fini dell'allertamento. Tuttavia non si escludono occasionali fenomeni franosi sui versanti caratterizzati da condizioni idrogeologiche particolarmente fragili, a seguito delle p",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
