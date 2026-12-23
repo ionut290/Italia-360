@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T21:58:15.202757+00:00",
+  "updated_at": "2026-12-23T02:21:36.317940+00:00",
   "items": [
+    {
+      "id": "20eb11c6b569af2f2fda",
+      "title": "Peter White",
+      "url": "https://culturabologna.it/events/583742",
+      "date": "2027-04-22T00:00:00+00:00",
+      "description": "Locomotiv | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "8c78d9a28b81d5d5b7c5",
+      "title": "MICHELE MEZZANOTTE",
+      "url": "https://culturabologna.it/events/578875",
+      "date": "2027-04-22T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "315e061061cddce7bbd9",
+      "title": "La banalità del bene. Filippo Giardina",
+      "url": "https://culturabologna.it/events/579010",
+      "date": "2027-04-22T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
     {
       "id": "8c8ff6c87f9d78fa4c58",
       "title": "ALICE MANGIONE",
@@ -310,46 +340,6 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "7dafabd08706978a71ce",
-      "title": "Vaz Tè",
-      "url": "https://culturabologna.it/events/582939",
-      "date": "2027-04-13T00:00:00+00:00",
-      "description": "Locomotiv | Eventi stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Navile"
-    },
-    {
-      "id": "98765e95ab9618c392aa",
-      "title": "Katia e Marielle Labèque",
-      "url": "https://culturabologna.it/events/568243",
-      "date": "2027-04-12T00:00:00+00:00",
-      "description": "Musica Insieme | I Concerti 2026|2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "341e17a4a53d0a850d81",
-      "title": "Il Gruffalò",
-      "url": "https://culturabologna.it/events/578964",
-      "date": "2027-04-11T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "ce37ec1164d00b4d519d",
-      "title": "La serva padrona di Pergolesi",
-      "url": "https://culturabologna.it/events/573132",
-      "date": "2027-04-11T00:00:00+00:00",
-      "description": "Stagione per famiglie e scuole 2026-2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
     },
     {
       "id": "39d624066673fad1be9c",
