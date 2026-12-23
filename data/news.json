@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:01:11.059917+00:00",
+  "updated_at": "2026-12-23T17:18:05.872606+00:00",
   "items": [
     {
       "id": "20eb11c6b569af2f2fda",
@@ -342,6 +342,16 @@
       "quartiere": "Porto-Saragozza"
     },
     {
+      "id": "73fb26e14217d7e7a72e",
+      "title": "Bollettino di vigilanza 199/2026 valido dalle 00:00 del 24/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5160958/bollettino199_2026.pdf",
+      "date": "2026-12-23T12:11:56+00:00",
+      "description": "Per la giornata di giovedì 24 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia non si escludono venti forti (50-61 Km/h) da nord-ovest, con possibili temporanei rinforzi o raffiche di intensità superiore, sull'Appennino cen",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "39d624066673fad1be9c",
       "title": "Allerta 125/2026 valida dalle 00:00 del 23/12/2026: piene dei fiumi",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5155146/allerta125_2026.pdf",
@@ -537,16 +547,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5040913/bollettino186_2026.pdf",
       "date": "2026-11-28T11:45:38+00:00",
       "description": "Nelle giornate di domenica 29 e lunedì 30 novembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia si prevedono venti di burrasca moderata (62 - 74 km/h) sul mare al largo, con raffiche anche di intensità superiore, e venti forti (",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "14bee621c7dad0cae70a",
-      "title": "Bollettino di vigilanza 185/2026 valido dalle 00:00 del 28/11/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5032714/bollettino185_2026.pdf",
-      "date": "2026-11-27T11:41:41+00:00",
-      "description": "Per sabato 28 novembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia, a causa del rinforzo della ventilazione in mare aperto, non si esclude al mattino un temporaneo aumento del moto ondoso fino a molto mosso al largo, in partico",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
