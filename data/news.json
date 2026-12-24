@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:36:40.654421+00:00",
+  "updated_at": "2026-12-24T17:45:16.490691+00:00",
   "items": [
     {
       "id": "912f6500806dfde934fa",
@@ -332,6 +332,16 @@
       "quartiere": ""
     },
     {
+      "id": "799129c8d1035db049a2",
+      "title": "Bollettino di vigilanza 200/2026 valido dalle 00:00 del 25/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5165386/bollettino200_2026.pdf",
+      "date": "2026-12-24T11:41:29+00:00",
+      "description": "Per le giornate di venerdì 25 e sabato 26 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "73fb26e14217d7e7a72e",
       "title": "Bollettino di vigilanza 199/2026 valido dalle 00:00 del 24/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5160958/bollettino199_2026.pdf",
@@ -527,16 +537,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5048948/bollettino187_2026.pdf",
       "date": "2026-11-30T11:53:42+00:00",
       "description": "Per martedì 1 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "a9ee4b2cdd4898b9f1b5",
-      "title": "Bollettino di vigilanza 186/2026 valido dalle 00:00 del 29/11/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5040913/bollettino186_2026.pdf",
-      "date": "2026-11-28T11:45:38+00:00",
-      "description": "Nelle giornate di domenica 29 e lunedì 30 novembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia si prevedono venti di burrasca moderata (62 - 74 km/h) sul mare al largo, con raffiche anche di intensità superiore, e venti forti (",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
