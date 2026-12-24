@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-23T22:57:09.766031+00:00",
+  "updated_at": "2026-12-24T03:15:56.299213+00:00",
   "items": [
+    {
+      "id": "912f6500806dfde934fa",
+      "title": "Mimma",
+      "url": "https://culturabologna.it/events/577290",
+      "date": "2027-04-23T00:00:00+00:00",
+      "description": "Teatro dell’Argine",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "bb4e9869dda376607de2",
+      "title": "Shokhakimov, Petrova | Sibelius / Rimskij-Korsakov",
+      "url": "https://culturabologna.it/events/583547",
+      "date": "2027-04-23T00:00:00+00:00",
+      "description": "Stagione Sinfonica 2027 del Teatro Comunale di Bologna",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "2458f3d69e45516b34d4",
+      "title": "The Rumpled",
+      "url": "https://culturabologna.it/events/577651",
+      "date": "2027-04-23T00:00:00+00:00",
+      "description": "Locomotiv | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
+    {
+      "id": "8afa8b29790c18d5cc24",
+      "title": "OMAGGIO A FRANCO BATTIATO",
+      "url": "https://culturabologna.it/events/578877",
+      "date": "2027-04-23T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "55db625071ea22b0d896",
+      "title": "Odio l’estate. E altri momenti trascurabili",
+      "url": "https://culturabologna.it/events/579012",
+      "date": "2027-04-23T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
     {
       "id": "20eb11c6b569af2f2fda",
       "title": "Peter White",
@@ -280,66 +330,6 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": ""
-    },
-    {
-      "id": "e246eeb56b97df26e410",
-      "title": "Io e Gianlu. Marta Zoboli e Gianluca De Angelis",
-      "url": "https://culturabologna.it/events/578996",
-      "date": "2027-04-14T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "d34fa89a9bf7d11d9257",
-      "title": "Yuki Serino e Martin Nöbauer",
-      "url": "https://culturabologna.it/events/577101",
-      "date": "2027-04-14T00:00:00+00:00",
-      "description": "ERF#StignaniMusica | Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "e7ece5c87a506fa06fc2",
-      "title": "Così è se vi pare",
-      "url": "https://culturabologna.it/events/574271",
-      "date": "2027-04-13T00:00:00+00:00",
-      "description": "Opera aperta. Teatro Arena del Sole e Teatro delle Moline | Stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "9d2d73be5935d67ee8ce",
-      "title": "Alieni in laguna",
-      "url": "https://culturabologna.it/events/578754",
-      "date": "2027-04-13T00:00:00+00:00",
-      "description": "con Andrea Pennacchi",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
-    },
-    {
-      "id": "854021b9fee1dcf65e2b",
-      "title": "XHULIANO DULE",
-      "url": "https://culturabologna.it/events/578865",
-      "date": "2027-04-13T00:00:00+00:00",
-      "description": "Teatro Dehon | Stagione 2026-2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "San Donato-San Vitale"
-    },
-    {
-      "id": "1b2343f615b5a7957e96",
-      "title": "Non ha senso ma mi adeguo. Monologo di pragmatismo comico",
-      "url": "https://culturabologna.it/events/555299",
-      "date": "2027-04-13T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2025/2026",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
     },
     {
       "id": "73fb26e14217d7e7a72e",
