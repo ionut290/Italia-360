@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T22:56:01.697884+00:00",
+  "updated_at": "2026-12-25T03:07:55.075523+00:00",
   "items": [
+    {
+      "id": "7118d2f0230050c7dcbe",
+      "title": "GUIDO DAMINI",
+      "url": "https://culturabologna.it/events/578880",
+      "date": "2027-04-24T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "0fe9ccdae9b03a812895",
+      "title": "Adam Green e Francesco Mandelli",
+      "url": "https://culturabologna.it/events/583377",
+      "date": "2027-04-24T00:00:00+00:00",
+      "description": "Covo Club | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
     {
       "id": "912f6500806dfde934fa",
       "title": "Mimma",
