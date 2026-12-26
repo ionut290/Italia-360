@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:01:25.422606+00:00",
+  "updated_at": "2026-12-26T10:00:07.942538+00:00",
   "items": [
     {
       "id": "7118d2f0230050c7dcbe",
@@ -562,16 +562,6 @@
       "quartiere": ""
     },
     {
-      "id": "3a991b14b152b8a01d51",
-      "title": "Lavori in VIA LARGA",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2026-10-05T22:00:00+00:00",
-      "description": "Lavori di bonifica della rete idrica Hera.",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "San Donato-San Vitale"
-    },
-    {
       "id": "508ea70d7cb1240b3667",
       "title": "Carta del docente, disponibile la vendita online dei titoli Tper",
       "url": "https://www.tper.it/news/carta-del-docente-online",
@@ -620,6 +610,16 @@
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
+    },
+    {
+      "id": "a78c158832ffc8d5bf33",
+      "title": "Lavori in VIA SABOTINO",
+      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
+      "date": "2025-11-23T23:00:00+00:00",
+      "description": "Lavori di ripristino del muro esterno della Caserma \"Mameli\"",
+      "source": "Cantieri stradali Comune di Bologna",
+      "category": "Viabilità",
+      "quartiere": "Porto-Saragozza"
     },
     {
       "id": "da6769cdc904d1ecf5da",
