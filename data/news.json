@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:36:03.130858+00:00",
+  "updated_at": "2026-12-28T17:50:38.247490+00:00",
   "items": [
     {
       "id": "9f54878a13cb209cc24a",
@@ -362,6 +362,16 @@
       "quartiere": ""
     },
     {
+      "id": "b137a3ced61b7e187577",
+      "title": "Bollettino di vigilanza 202/2026 valido dalle 00:00 del 29/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5182280/bollettino202_2026.pdf",
+      "date": "2026-12-28T11:40:09+00:00",
+      "description": "Per martedì 29 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "4d47f4b56b81bda851d4",
       "title": "Bollettino di vigilanza 201/2026 valido dalle 00:00 del 27/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5170612/bollettino201_2026.pdf",
@@ -562,16 +572,6 @@
       "quartiere": ""
     },
     {
-      "id": "09c85d70e1bd68489efd",
-      "title": "Bollettino di vigilanza 188/2026 valido dalle 00:00 del 02/12/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5049211/bollettino188_2026.pdf",
-      "date": "2026-12-01T11:35:33+00:00",
-      "description": "Per mercoledì 2 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
       "id": "508ea70d7cb1240b3667",
       "title": "Carta del docente, disponibile la vendita online dei titoli Tper",
       "url": "https://www.tper.it/news/carta-del-docente-online",
@@ -616,7 +616,7 @@
       "title": "Deviazioni del servizio: resta aggiornato prima di partire",
       "url": "https://www.tper.it/content/deviazioni-del-servizio-resta-aggiornato-prima-di-partire",
       "date": "2026-02-05T10:17:30+01:00",
-      "description": ".news-deviazioni { margin: 0 auto !important; } .news-deviazioni * { box-sizing: border-box !important; } .news-deviazioni .intro { margin-bottom: 30px !important; } .news-deviazioni .intro-evidenza { margin-bottom: 18px !important; font-size: 1.15em !importan",
+      "description": "Prima di metterti in viaggio, consulta gli aggiornamenti sul servizio per verificare eventuali modifiche a linee, percorsi e fermate. Nella pagina dedicata alle deviazioni del servizio trovi le principali variazioni temporanee dovute a lavori, cantieri, eventi",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
