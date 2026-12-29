@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:37:36.359650+00:00",
+  "updated_at": "2026-12-29T18:01:50.940022+00:00",
   "items": [
     {
       "id": "b7512b3e67f55201f14d",
@@ -392,6 +392,16 @@
       "quartiere": ""
     },
     {
+      "id": "1e6fa1d79f8a562f2f95",
+      "title": "Bollettino di vigilanza 203/2026 valido dalle 00:00 del 30/12/2026: nessuna allerta.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5186503/bollettino203_2026.pdf",
+      "date": "2026-12-29T11:43:04+00:00",
+      "description": "Per mercoledì 30 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "7a0caddb2c6eeaf924ad",
       "title": "Bologna – Capodanno 2027: modifiche al servizio bus nella notte di San Silvestro",
       "url": "https://www.tper.it/news/bologna-modifiche-servizio-capodanno-2027",
@@ -602,16 +612,6 @@
       "quartiere": ""
     },
     {
-      "id": "cbc57750ec59bfdc6a4c",
-      "title": "Bollettino di vigilanza 189/2026 valido dalle 00:00 del 03/12/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5057221/bollettino189_2026.pdf",
-      "date": "2026-12-02T11:37:06+00:00",
-      "description": "Per giovedì 3 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento, tuttavia sono attese, più probabilmente nelle aree pianeggianti e vallive, temperature notturne diffusamente inferiori a 0 °C con gelate.",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
       "id": "508ea70d7cb1240b3667",
       "title": "Carta del docente, disponibile la vendita online dei titoli Tper",
       "url": "https://www.tper.it/news/carta-del-docente-online",
@@ -672,11 +672,21 @@
       "quartiere": "Porto-Saragozza"
     },
     {
-      "id": "da6769cdc904d1ecf5da",
-      "title": "Linea Q - da lunedì 19 maggio la nuova linea a tariffa urbana tra Ospedale Maggiore ed Aeroporto",
-      "url": "https://www.tper.it/content/linea-q-da-lunedi-19-maggio-la-nuova-linea-tariffa-urbana-tra-ospedale-maggiore-ed",
+      "id": "341b9b29e44af3ac0499",
+      "title": "I servizi di bus per le partite del Bologna FC 1909",
+      "url": "https://www.tper.it/servizi-stadio-per-le-partite-del-bfc1909",
+      "date": "2025-08-20T10:56:09+02:00",
+      "description": ".news-stadio-tper { margin: 0 auto !important; } .news-stadio-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-stadio-tper .sezione-titolo { margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26px !important; border-bo",
+      "source": "TPER Bologna",
+      "category": "Trasporti",
+      "quartiere": ""
+    },
+    {
+      "id": "6b5c53b69873210ca2a4",
+      "title": "Linea Q – Collegamento a tariffa urbana tra Ospedale Maggiore e Aeroporto di Bologna",
+      "url": "https://www.tper.it/news/linea-q-aeroporto-bologna",
       "date": "2025-05-16T15:10:24+02:00",
-      "description": "Debutta lunedì la LINEA Q realizzata in collaborazione con Aeroporto di Bologna. Tra mezzanotte e le due del mattino prosegue da e per la Stazione Centrale. A bordo valgono anche gli abbonamenti urbani e i titoli integrati Mex. … LEGGI TUTTO",
+      "description": ".news-lineaq-tper { margin: 0 auto !important; } .news-lineaq-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-lineaq-tper .sezione-titolo { clear: both !important; margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
@@ -692,21 +702,21 @@
       "quartiere": ""
     },
     {
-      "id": "9d9ebb10b29639113f64",
-      "title": "Tper info viabilità: il nuovo canale Telegram per aggiornamenti in tempo reale",
-      "url": "https://www.tper.it/%E2%80%9Ctper-info-viabilit%C3%A0%E2%80%9D-il-canale-telegram-di-informazione-di-tper",
+      "id": "8bf5eb8af3d2729eec06",
+      "title": "Tper info viabilità: il canale Telegram per gli aggiornamenti in tempo reale",
+      "url": "https://www.tper.it/news/tper-info-viabilita-telegram",
       "date": "2025-03-24T10:03:00+01:00",
-      "description": "Tper apre il proprio canale Telegram per dare comunicazione agli utenti, il più possibile in tempo reale , delle deviazioni e delle modifiche alla viabilità del trasporto pubblico nel bacino metropolitano di Bologna . Per chi lo desidera, semplicemente iscrive",
+      "description": ".news-telegram-tper { margin: 0 auto !important; } .news-telegram-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-telegram-tper .sezione-titolo { margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26px !important; bor",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
     },
     {
-      "id": "c8c418b9d9e741746c39",
+      "id": "f6abcd7554660bb3ef81",
       "title": "Roger integra Corrente tra i suoi servizi",
-      "url": "https://www.tper.it/content/roger-integra-corrente-tra-i-suoi-servizi",
+      "url": "https://www.tper.it/news/roger-integra-corrente",
       "date": "2025-01-30T14:47:03+01:00",
-      "description": "Mobilità sempre più connessa con l’ultimo aggiornamento dell’app Roger , l’app di viaggio regionale sviluppata da Tper, integra Corrente tra i suoi servizi. Oltre a fornire informazioni in tempo reale su autobus e treni e consentire l’acquisto di biglietti dig",
+      "description": ".news-roger-corrente-tper { margin: 0 auto !important; } .news-roger-corrente-tper * { box-sizing: border-box !important; } /* BOX INFORMATIVI */ .news-roger-corrente-tper .nota { margin: 25px 0 !important; padding-left: 20px !important; border-left: 5px solid",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
@@ -736,7 +746,7 @@
       "title": "Utilizzo abbonamento annuale studenti - Università di Bologna",
       "url": "https://www.tper.it/content/utilizzo-abbonamento-annuale-studenti-universita-di-bologna",
       "date": "2023-01-12T17:24:16+01:00",
-      "description": "Gli abbonamenti a tariffa agevolata acquistati online, nell’ambito della convenzione tra l’Università di Bologna e Tper, devono essere ritirati presso la Biglietteria Tper in Via Marconi 4 prima della data di inizio validità (indicata durante l'acquisto e ripo",
+      "description": ".news-universita-tper { margin: 0 auto !important; } .news-universita-tper * { box-sizing: border-box !important; } /* BOX INFORMATIVI */ .news-universita-tper .nota { margin: 25px 0 !important; padding-left: 20px !important; border-left: 5px solid #CCCCCC !im",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
