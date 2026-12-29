@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:54:50.236926+00:00",
+  "updated_at": "2026-12-29T09:37:36.359650+00:00",
   "items": [
     {
       "id": "b7512b3e67f55201f14d",
@@ -392,6 +392,16 @@
       "quartiere": ""
     },
     {
+      "id": "7a0caddb2c6eeaf924ad",
+      "title": "Bologna – Capodanno 2027: modifiche al servizio bus nella notte di San Silvestro",
+      "url": "https://www.tper.it/news/bologna-modifiche-servizio-capodanno-2027",
+      "date": "2026-12-29T08:46:11+01:00",
+      "description": ".tper-news .nota { border-left: 4px solid currentColor; padding: 16px 20px; margin: 24px 0; } .tper-news .nota &gt; :first-child { margin-top: 0; } .tper-news .nota &gt; :last-child { margin-bottom: 0; } .tper-news .azioni { display: flex; flex-wrap: wrap; gap",
+      "source": "TPER Bologna",
+      "category": "Trasporti",
+      "quartiere": ""
+    },
+    {
       "id": "b137a3ced61b7e187577",
       "title": "Bollettino di vigilanza 202/2026 valido dalle 00:00 del 29/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5182280/bollettino202_2026.pdf",
@@ -606,7 +616,7 @@
       "title": "Carta del docente, disponibile la vendita online dei titoli Tper",
       "url": "https://www.tper.it/news/carta-del-docente-online",
       "date": "2026-09-17T09:35:46+02:00",
-      "description": "Da oggi è possibile utilizzare la Carta del docente per acquistare titoli di viaggio Tper nei bacini di Bologna e Ferrara . Tper ha completato sia la registrazione presso il portale nazionale del Ministero sia le procedure informatiche necessarie per abilitare",
+      "description": ".news-carta-docente-tper { margin: 0 auto !important; } .news-carta-docente-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-carta-docente-tper .sezione-titolo { margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26px ",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
@@ -616,7 +626,7 @@
       "title": "San Benedetto Val di Sambro: abbonamento bus agevolato per raggiungere la stazione",
       "url": "https://www.tper.it/news/abbonamento-bus-agevolato-san-benedetto-vds",
       "date": "2026-08-17T08:55:19+02:00",
-      "description": "Dal 1° settembre 2026 , in seguito alla temporanea chiusura per lavori del parcheggio della stazione ferroviaria di San Benedetto Val di Sambro , sarà disponibile un’agevolazione per favorire l’utilizzo del bus per raggiungere la stazione. I titolari di un abb",
+      "description": ".news-san-benedetto-tper { margin: 0 auto !important; } .news-san-benedetto-tper * { box-sizing: border-box !important; } /* BOX INFORMATIVI */ .news-san-benedetto-tper .nota { margin: 25px 0 !important; padding-left: 20px !important; border-left: 5px solid cu",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
@@ -642,11 +652,11 @@
       "quartiere": ""
     },
     {
-      "id": "98a06ddf562ceda3497b",
+      "id": "c8fe802a4d4bfff958f0",
       "title": "Deviazioni del servizio: resta aggiornato prima di partire",
-      "url": "https://www.tper.it/content/deviazioni-del-servizio-resta-aggiornato-prima-di-partire",
+      "url": "https://www.tper.it/news/deviazioni-del-servizio",
       "date": "2026-02-05T10:17:30+01:00",
-      "description": "Prima di metterti in viaggio, consulta gli aggiornamenti sul servizio per verificare eventuali modifiche a linee, percorsi e fermate. Nella pagina dedicata alle deviazioni del servizio trovi le principali variazioni temporanee dovute a lavori, cantieri, eventi",
+      "description": ".news-viabilita-tper { margin: 0 auto !important; } .news-viabilita-tper * { box-sizing: border-box !important; } /* PULSANTI */ .news-viabilita-tper .azioni { display: flex !important; flex-wrap: wrap !important; gap: 10px !important; margin-top: 24px !import",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
@@ -676,7 +686,7 @@
       "title": "Nuove tariffe agevolate per gli abbonamenti annuali urbani a Bologna, in base all’ISEE",
       "url": "https://www.tper.it/ISEE-abbonamenti-annuali-urbani-Comune-di-Bologna",
       "date": "2025-04-30T15:32:22+02:00",
-      "description": "Dal 1° maggio sono attive le nuove tariffe per gli abbonamenti annuali personali urbani , riservate ai residenti nel Comune di Bologna . Le agevolazioni si basano sul valore ISEE ordinario e sono suddivise in tre fasce: 230 euro per chi ha un ISEE inferiore a ",
+      "description": ".news-isee-tper { margin: 0 auto !important; } .news-isee-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-isee-tper .sezione-titolo { margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26px !important; border-bottom: ",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
