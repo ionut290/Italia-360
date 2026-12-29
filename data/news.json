@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-28T17:50:38.247490+00:00",
+  "updated_at": "2026-12-29T01:54:50.236926+00:00",
   "items": [
+    {
+      "id": "b7512b3e67f55201f14d",
+      "title": "Lo spettacolo maledetto. Ogni oggetto porta con sé una storia… e una maledizione!",
+      "url": "https://culturabologna.it/events/579014",
+      "date": "2027-04-28T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "7c19ff6b43e28f16935b",
+      "title": "HEIMI",
+      "url": "https://culturabologna.it/events/578882",
+      "date": "2027-04-28T00:00:00+00:00",
+      "description": "Teatro Dehon | Stagione 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
+    {
+      "id": "bf8d65f1d090bf4b3647",
+      "title": "Sunday,June",
+      "url": "https://culturabologna.it/events/579496",
+      "date": "2027-04-28T00:00:00+00:00",
+      "description": "Covo Club | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "San Donato-San Vitale"
+    },
     {
       "id": "9f54878a13cb209cc24a",
       "title": "Ioffe, Pagano | Prokof'ev / Čajkovskij",
