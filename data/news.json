@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-29T23:39:25.222448+00:00",
+  "updated_at": "2026-12-30T06:29:11.567984+00:00",
   "items": [
+    {
+      "id": "06d5109d534c2aa711be",
+      "title": "Emmanuel Pahud e L’Appassionata",
+      "url": "https://culturabologna.it/events/577105",
+      "date": "2027-04-29T00:00:00+00:00",
+      "description": "ERF#StignaniMusica | Stagione 2026/2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "1186929a9ca826a17760",
+      "title": "Long Live The Queen. Il Grande Tributo Queen",
+      "url": "https://culturabologna.it/events/580108",
+      "date": "2027-04-29T00:00:00+00:00",
+      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027 | EVENTO OSPITE",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Porto-Saragozza"
+    },
+    {
+      "id": "7c93e965c1264df43c3a",
+      "title": "DELL'AMORE, DELLA GUERRA E DEGLI ULTIMI",
+      "url": "https://culturabologna.it/events/581090",
+      "date": "2027-04-29T00:00:00+00:00",
+      "description": "di e con Stefano Fresi voce e sax Cristiana Polegri chitarra Egidio Marchitelli “Dell’amore, della guerra e degli ultimi” è uno spettacolo musicale messo in scena da Stefano Fresi e Cristiana Polegri. Un susseguirsi di canzoni, pensieri tratti dai diari di Fab",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "9a017f3687b989e487e7",
+      "title": "L’IMPORTANZA DI CHIAMARSI FRANCO",
+      "url": "https://culturabologna.it/events/580423",
+      "date": "2027-04-29T00:00:00+00:00",
+      "description": "COMPAGNIA TEATRALE ZERIMAGO | TORINO",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
+      "id": "3721b4882ea3dbcbe39f",
+      "title": "La Crus",
+      "url": "https://culturabologna.it/events/582039",
+      "date": "2027-04-29T00:00:00+00:00",
+      "description": "Locomotiv | Eventi stagione 2026/27",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": "Navile"
+    },
     {
       "id": "b7512b3e67f55201f14d",
       "title": "Lo spettacolo maledetto. Ogni oggetto porta con sé una storia… e una maledizione!",
