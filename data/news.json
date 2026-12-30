@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:29:11.567984+00:00",
+  "updated_at": "2026-12-30T15:11:49.830938+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -442,6 +442,16 @@
       "quartiere": ""
     },
     {
+      "id": "b35bb79ff5e2399781a6",
+      "title": "Allerta 126/2026 valida dalle 00:00 del 31/12/2026: vento, piene dei fiumi, frane e piene dei corsi minori",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5190994/allerta126_2026.pdf",
+      "date": "2026-12-30T11:53:30+00:00",
+      "description": "Allerta +++ARANCIONE+++ per +++vento+++ nelle province di PR, RE, MO, BO, RA, FC, RN. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO; per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO; per +++vento+++ ne",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "1e6fa1d79f8a562f2f95",
       "title": "Bollettino di vigilanza 203/2026 valido dalle 00:00 del 30/12/2026: nessuna allerta.",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5186503/bollettino203_2026.pdf",
@@ -649,16 +659,6 @@
       "description": ".codice-tper.news-ricarica { text-align: left !important; margin: 0 auto !important; } .codice-tper.news-ricarica h2 { margin: 32px 0 16px !important; } .codice-tper.news-ricarica p { margin: 0 0 16px !important; } .codice-tper.news-ricarica ul, .codice-tper.n",
       "source": "TPER Bologna",
       "category": "Trasporti",
-      "quartiere": ""
-    },
-    {
-      "id": "1d5df8df407f512b9700",
-      "title": "Bollettino di vigilanza 190/2026 valido dalle 00:00 del 04/12/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5061224/bollettino190_2026.pdf",
-      "date": "2026-12-03T11:35:09+00:00",
-      "description": "Per la giornata di venerdì 4 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
       "quartiere": ""
     },
     {
