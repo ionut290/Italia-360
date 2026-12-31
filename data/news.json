@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:25:10.376438+00:00",
+  "updated_at": "2026-12-31T02:43:10.658473+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -420,26 +420,6 @@
       "source": "Bologna Welcome",
       "category": "Eventi",
       "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "778277a0c8bd4e9e20be",
-      "title": "IN A LIFETIME",
-      "url": "https://culturabologna.it/events/581282",
-      "date": "2027-04-15T00:00:00+00:00",
-      "description": "Teatro Dehon | Stagione 2026-2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "San Donato-San Vitale"
-    },
-    {
-      "id": "b3a7e04073fd48eb36ec",
-      "title": "POVERINI!",
-      "url": "https://culturabologna.it/events/580421",
-      "date": "2027-04-15T00:00:00+00:00",
-      "description": "La classe dirigente del 2050",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": ""
     },
     {
       "id": "b35bb79ff5e2399781a6",
