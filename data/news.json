@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:56:53.617050+00:00",
+  "updated_at": "2026-12-31T18:46:09.046975+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -422,6 +422,16 @@
       "quartiere": "Porto-Saragozza"
     },
     {
+      "id": "22e4c977e2b9bf39fa50",
+      "title": "Allerta 001/2027 valida dalle 00:00 del 01/01/2027: vento, frane e piene dei corsi minori",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5195438/allerta001_2027.pdf",
+      "date": "2026-12-31T11:58:16+00:00",
+      "description": "Allerta +++ARANCIONE+++ per +++vento+++ nelle province di PC, PR, RE, MO, BO, RA, FC, RN. Allerta +++GIALLA+++ per +++frane e piene dei corsi minori+++ nelle province di PC, PR, RE, MO, BO; per +++vento+++ nelle province di PC, PR, RE, MO, BO, RA, FC, RN. Nell",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "b35bb79ff5e2399781a6",
       "title": "Allerta 126/2026 valida dalle 00:00 del 31/12/2026: vento, piene dei fiumi, frane e piene dei corsi minori",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5190994/allerta126_2026.pdf",
@@ -443,7 +453,7 @@
     },
     {
       "id": "7a0caddb2c6eeaf924ad",
-      "title": "Bologna – Capodanno 2027: modifiche al servizio bus nella notte di San Silvestro",
+      "title": "Bologna – [AGGIORNAMENTO] Capodanno 2027: modifiche al servizio bus nella notte di San Silvestro",
       "url": "https://www.tper.it/news/bologna-modifiche-servizio-capodanno-2027",
       "date": "2026-12-29T08:46:11+01:00",
       "description": ".tper-news .nota { border-left: 4px solid currentColor; padding: 16px 20px; margin: 24px 0; } .tper-news .nota &gt; :first-child { margin-top: 0; } .tper-news .nota &gt; :last-child { margin-bottom: 0; } .tper-news .azioni { display: flex; flex-wrap: wrap; gap",
@@ -617,16 +627,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5065892/bollettino192_2026.pdf",
       "date": "2026-12-07T11:39:35+00:00",
       "description": "Per le giornate di martedì 8 e mercoledì 9 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "44f73796b12bbdecaa7a",
-      "title": "Bollettino di vigilanza 191/2026 valido dalle 00:00 del 05/12/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5061615/bollettino191_2026.pdf",
-      "date": "2026-12-04T11:58:17+00:00",
-      "description": "Da sabato 5 a lunedì 7 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia sono previste, nelle aree di pianura, temperature di notte ed al mattino diffusamente inferiori a 0°C con possibilità di gelate estese.",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
