@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:20:55.501179+00:00",
+  "updated_at": "2027-01-01T17:25:45.781379+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -422,6 +422,16 @@
       "quartiere": "Porto-Saragozza"
     },
     {
+      "id": "3e9b5043312c35231352",
+      "title": "Allerta 002/2027 valida dalle 00:00 del 02/01/2027: piene dei fiumi, frane e piene dei corsi minori, vento",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5195800/allerta002_2027.pdf",
+      "date": "2027-01-01T12:15:05+00:00",
+      "description": "Allerta +++ARANCIONE+++ per +++piene dei fiumi+++ sulle province di PR, RE, MO, BO, FE, RA; per +++frane e piene dei corsi minori+++ sulle province di PR, RE, MO, BO, RA; per +++vento+++ sulle province di PR, RE, MO, BO, RA, FC, RN. Allerta +++GIALLA+++ per ++",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
+    },
+    {
       "id": "22e4c977e2b9bf39fa50",
       "title": "Allerta 001/2027 valida dalle 00:00 del 01/01/2027: vento, frane e piene dei corsi minori",
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5195438/allerta001_2027.pdf",
@@ -617,16 +627,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5086263/bollettino193_2026.pdf",
       "date": "2026-12-09T11:38:52+00:00",
       "description": "Nella giornata di giovedì 10 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia, sulle aree del crinale appenninico e quelle limitrofe non si esclude localmente e temporaneamente un'intensificazione della ventilazione dai qua",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "97399f049a051e43cfe3",
-      "title": "Bollettino di vigilanza 192/2026 valido dalle 00:00 del 08/12/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5065892/bollettino192_2026.pdf",
-      "date": "2026-12-07T11:39:35+00:00",
-      "description": "Per le giornate di martedì 8 e mercoledì 9 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento.",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
