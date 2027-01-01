@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:46:09.046975+00:00",
+  "updated_at": "2027-01-01T00:36:56.120882+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -780,16 +780,6 @@
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
-    },
-    {
-      "id": "32f361ecb8ab22efd67a",
-      "title": "Lavori in VIA STAZIONE ROVERI",
-      "url": "https://opendata.comune.bologna.it/explore/dataset/lavori-pubblici/table/",
-      "date": "2022-12-05T23:00:00+00:00",
-      "description": "Istituzione fermate temporanee del servizio bus sostitutivo della linea Bologna - Portomaggiore",
-      "source": "Cantieri stradali Comune di Bologna",
-      "category": "Viabilità",
-      "quartiere": "San Donato-San Vitale"
     },
     {
       "id": "00950dac034f283764d3",
