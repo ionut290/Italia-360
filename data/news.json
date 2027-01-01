@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:36:56.120882+00:00",
+  "updated_at": "2027-01-01T08:20:55.501179+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -672,16 +672,6 @@
       "quartiere": ""
     },
     {
-      "id": "0870679cd6e6b3a0b0a5",
-      "title": "Ecoticket gratuito per caregiver familiari a Bologna",
-      "url": "https://www.tper.it/content/ecoticket-gratuito-caregiver-familiari-bologna",
-      "date": "2026-02-06T12:07:03+01:00",
-      "description": "Il Comune di Bologna offre ai caregiver familiari registrati un Ecoticket gratuito per viaggiare sui mezzi urbani Tper. Il titolo, caricato su tessera \"Mi Muovo\", copre 20 giorni di viaggio entro 10 mesi. Possono richiederlo i residenti che assistono familiari",
-      "source": "TPER Bologna",
-      "category": "Trasporti",
-      "quartiere": ""
-    },
-    {
       "id": "c8fe802a4d4bfff958f0",
       "title": "Deviazioni del servizio: resta aggiornato prima di partire",
       "url": "https://www.tper.it/news/deviazioni-del-servizio",
@@ -717,16 +707,6 @@
       "url": "https://www.tper.it/news/linea-q-aeroporto-bologna",
       "date": "2025-05-16T15:10:24+02:00",
       "description": ".news-lineaq-tper { margin: 0 auto !important; } .news-lineaq-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-lineaq-tper .sezione-titolo { clear: both !important; margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26",
-      "source": "TPER Bologna",
-      "category": "Trasporti",
-      "quartiere": ""
-    },
-    {
-      "id": "6d7a626939a3aa2dffa3",
-      "title": "Nuove tariffe agevolate per gli abbonamenti annuali urbani a Bologna, in base all’ISEE",
-      "url": "https://www.tper.it/ISEE-abbonamenti-annuali-urbani-Comune-di-Bologna",
-      "date": "2025-04-30T15:32:22+02:00",
-      "description": ".news-isee-tper { margin: 0 auto !important; } .news-isee-tper * { box-sizing: border-box !important; } /* TITOLI */ .news-isee-tper .sezione-titolo { margin-top: 35px !important; padding-bottom: 12px !important; margin-bottom: 26px !important; border-bottom: ",
       "source": "TPER Bologna",
       "category": "Trasporti",
       "quartiere": ""
