@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:18:13.529191+00:00",
+  "updated_at": "2027-01-02T14:29:04.623842+00:00",
   "items": [
     {
       "id": "06d5109d534c2aa711be",
@@ -362,6 +362,16 @@
       "quartiere": ""
     },
     {
+      "id": "90051bb7f74d9fb26641",
+      "title": "Buster Keaton: Cineconcerto Lezione - prova aperta",
+      "url": "https://culturabologna.it/events/571723",
+      "date": "2027-04-16T00:00:00+00:00",
+      "description": "Stagione per famiglie e scuole 2026-2027",
+      "source": "Bologna Welcome",
+      "category": "Eventi",
+      "quartiere": ""
+    },
+    {
       "id": "5a5293b218113aa785c7",
       "title": "LA STRANISSIMA COPPIA",
       "url": "https://culturabologna.it/events/578870",
@@ -392,34 +402,14 @@
       "quartiere": ""
     },
     {
-      "id": "3b0c544fc5b736ca8a1f",
-      "title": "Ma a noi piace pensarlo ancora dietro al motore… I Musici di Guccini",
-      "url": "https://culturabologna.it/events/578999",
-      "date": "2027-04-16T00:00:00+00:00",
-      "description": "Teatro Celebrazioni. Ti porta dove vuoi tu - Stagione 2026/2027",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
-    },
-    {
-      "id": "de4becb0a23d921e7ee9",
-      "title": "Bad Nerves",
-      "url": "https://culturabologna.it/events/582035",
-      "date": "2027-04-16T00:00:00+00:00",
-      "description": "Locomotiv | Eventi stagione 2026/27",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Navile"
-    },
-    {
-      "id": "195b3339443734a376e1",
-      "title": "Boreyko, Ho | Silvestrov – Mozart - Stravinskij",
-      "url": "https://culturabologna.it/events/583492",
-      "date": "2027-04-16T00:00:00+00:00",
-      "description": "Stagione Sinfonica 2027 del Teatro Comunale di Bologna",
-      "source": "Bologna Welcome",
-      "category": "Eventi",
-      "quartiere": "Porto-Saragozza"
+      "id": "c0f0c43561744a1ef5cf",
+      "title": "Allerta 003/2027 valida dalle 00:00 del 03/01/2027: piene dei fiumi, neve, stato del mare e altri fenomeni.",
+      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5204354/allerta003_2027.pdf",
+      "date": "2027-01-02T12:05:46+00:00",
+      "description": "Allerta +++ARANCIONE+++ per +++piene dei fiumi+++ nelle province di PR, RE, MO, BO, FE, RA; per +++neve+++ nelle province di RA, FC, RN; per +++stato del mare+++ nelle province di FE, RA, FC, RN. Allerta +++GIALLA+++ per +++piene dei fiumi+++ nelle province di",
+      "source": "Allerta Meteo Emilia-Romagna",
+      "category": "Meteo e allerte",
+      "quartiere": ""
     },
     {
       "id": "3e9b5043312c35231352",
@@ -617,16 +607,6 @@
       "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5087313/bollettino194_2026.pdf",
       "date": "2026-12-10T11:40:17+00:00",
       "description": "Per la giornata di venerdì 11 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia sulle aree di crinale appenninico, durante le ore notturne, si prevedono venti forti (50-61 Km/h) da sud ovest, con possibili temporanei rinforz",
-      "source": "Allerta Meteo Emilia-Romagna",
-      "category": "Meteo e allerte",
-      "quartiere": ""
-    },
-    {
-      "id": "e1fc8847de80accccae0",
-      "title": "Bollettino di vigilanza 193/2026 valido dalle 00:00 del 10/12/2026: nessuna allerta.",
-      "url": "https://allertameteo.regione.emilia-romagna.it/documents/20181/5086263/bollettino193_2026.pdf",
-      "date": "2026-12-09T11:38:52+00:00",
-      "description": "Nella giornata di giovedì 10 dicembre non sono previsti fenomeni significativi ai fini dell'allertamento. Tuttavia, sulle aree del crinale appenninico e quelle limitrofe non si esclude localmente e temporaneamente un'intensificazione della ventilazione dai qua",
       "source": "Allerta Meteo Emilia-Romagna",
       "category": "Meteo e allerte",
       "quartiere": ""
